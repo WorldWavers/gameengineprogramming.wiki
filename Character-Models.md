@@ -1,3 +1,6 @@
 1. [Chicken](https://drive.google.com/open?id=1EuyHV4U5VrfXXNxkcd1lCRTX253lkuur) (1 Maret 2018,12:37 AM)
 2. [The Sled](https://drive.google.com/open?id=1qoqQmGcSx33tEc9U7ZaSmDvcf0L8DYTB) (2 Maret 2018,11:04 PM)
 3. [Bunny (Rough Ver)](https://drive.google.com/file/d/1av7g69mmWh8_jInPgXMg6kWytCtCB5-1/view?usp=sharing) (2 April 2018,9:06 PM)
+4. [Bunny (Rigged Ver)](https://drive.google.com/file/d/1gu-FjoWpHhJ62HtLKQrX14iLMMmGSh7R/view?usp=sharing) (10 April 2018, 8:54 PM)
+
+Blender Files : [Click Here](https://drive.google.com/drive/folders/1ztp_-3hAmtLEXGbG9zmjgUT3BeRdQTan?usp=sharing)
